@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "export PROJECT_MANAGER_DIR=\"/Users/avinashvidyanand/Documents/projects\" && bash \"${CLAUDE_PLUGIN_ROOT}/skills/project-manager/scripts/scan_projects.sh\" --quiet || true"
+          }
+        ]
+      }
+    ]
+  }
+}

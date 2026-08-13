@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude Code temporary files
+.claude/
+
+# Logs
+*.log
+logs/
+
+# Project manager state
+.project-manager/
